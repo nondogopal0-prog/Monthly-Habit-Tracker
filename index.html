@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Monthly Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Monthly Habit Tracker</h1>
+
+        <div class="top-info">
+            <input type="text" id="usernameInput" placeholder="Enter Name">
+            <select id="monthSelect"></select>
+            <input type="number" id="yearInput" placeholder="Year">
+            <div class="points-box">
+                ⭐ <span id="points">0</span> Points
+            </div>
+        </div>
+    </header>
+
+    <section class="tracker">
+        <table id="habitTable">
+            <thead>
+                <tr>
+                    <th>Habits</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <section class="graph-section">
+        <h2>Daily Progress</h2>
+        <canvas id="scoreChart"></canvas>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
